@@ -1,0 +1,27 @@
+
+=== SECURITY DETECTION REPORT ===
+
+Valid records: 12
+Invalid records skipped: 0
+
+1. Failed login attempts by IP
+192.168.1.10: 3 failures
+192.168.1.20: 2 failures
+192.168.1.30: 3 failures
+192.168.1.40: 3 failures
+
+2. Brute-force detection
+No brute-force alert for 192.168.1.10, account komal
+No brute-force alert for 192.168.1.10, account admin
+No brute-force alert for 192.168.1.10, account root
+No brute-force alert for 192.168.1.20, account komal
+No brute-force alert for 192.168.1.30, account admin
+No brute-force alert for 192.168.1.30, account root
+No brute-force alert for 192.168.1.30, account guest
+ALERT: Possible brute-force from 192.168.1.40 against account testuser: 3 attempts
+
+3. Password spraying detection
+ALERT: Possible password spraying from 192.168.1.10 against 3 accounts
+No spraying alert for 192.168.1.20
+ALERT: Possible password spraying from 192.168.1.30 against 3 accounts
+No spraying alert for 192.168.1.40
